@@ -1,0 +1,50 @@
+{
+  "repo": {
+    "owner": "roboflow",
+    "name": "supervision",
+    "repo": "roboflow/supervision",
+    "url": "https://github.com/roboflow/supervision",
+    "description": "We write your reusable computer vision tools. 💜",
+    "language": "Python",
+    "stars": 43452,
+    "forks": 3863,
+    "stars_today": 699,
+    "topics": [],
+    "readme": "",
+    "homepage": "",
+    "pushed_at": "",
+    "created_at": "",
+    "open_issues": 0,
+    "default_branch": "",
+    "license_name": "",
+    "score": 1348.5,
+    "score_reasons": [
+      "今日新增 699 stars",
+      "总 stars 43452"
+    ],
+    "fetched_at": "2026-06-10T16:59:01.156412+00:00"
+  },
+  "brief": {
+    "repo": "roboflow/supervision",
+    "url": "https://github.com/roboflow/supervision",
+    "description": "We write your reusable computer vision tools. 💜",
+    "language": "Python",
+    "topics": [],
+    "homepage": "",
+    "stats": {
+      "stars": 43452,
+      "forks": 3863,
+      "stars_today": 699,
+      "open_issues": 0,
+      "license": ""
+    },
+    "summary_source": [],
+    "features": [],
+    "install": "",
+    "usage": "",
+    "score_reasons": [
+      "今日新增 699 stars",
+      "总 stars 43452"
+    ]
+  }
+}
